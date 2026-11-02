@@ -3,12 +3,20 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "cucumber-js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@eslint/js": "^9.27.0",
     "@playwright/test": "^1.52.0",
-    "@types/node": "^22.15.18"
+    "@types/eslint__js": "^9.14.0",
+    "@types/node": "^22.15.18",
+    "eslint": "^9.27.0",
+    "typescript": "^5.8.3",
+    "@cucumber/cucumber": "^10.3.1",
+    "allure-playwright": "^2.11.1"
   }
 }

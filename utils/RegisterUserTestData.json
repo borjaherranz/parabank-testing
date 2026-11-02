@@ -1,0 +1,15 @@
+[
+    {
+        "firstName": "Borja",
+        "lastName": "Cuadrado",
+        "address": "Calle de la paz, 8, 3C",
+        "city": "Madrid",
+        "state": "Madrid",
+        "zipCode": "28013",
+        "phoneNumber": "666666666",
+        "ssn": "123456789",
+        "username": "borja.cuadrado",
+        "password": "123456",
+        "confirmPassword": "123456"
+    }
+]
