@@ -1,4 +1,5 @@
 class HomePage {
+    
     constructor(page) {
         this.page = page;
         this.userName = page.locator("input[name='username']");
@@ -18,4 +19,4 @@ class HomePage {
     
 }
 
-module.exports = { HomePage };
+export default { HomePage };

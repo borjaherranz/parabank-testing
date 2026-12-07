@@ -17,6 +17,10 @@ class RegisterUserPage {
         this.successMessage = page.locator('#rightPanel > p');
     }
 
+    async triggerMandatoryField() {
+        await this.registerButton.click();
+    }
+
     async registerNewUser(data) {
         const fieldsToRegister = [
             [this.firstName, data.firstName],
@@ -39,7 +43,6 @@ class RegisterUserPage {
         await this.registerButton.click();
     }
 
-
     async getSuccessMessage() {
         await this.successMessage.waitForLoadState('networkidle');
         return this.successMessage.textContent();
@@ -47,4 +50,4 @@ class RegisterUserPage {
 
 }
 
-module.exports = { RegisterUserPage };
+export default { RegisterUserPage };

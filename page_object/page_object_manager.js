@@ -1,11 +1,12 @@
-const { HomePage } = require('./home_page');
-const { RegisterUserPage } = require('./register_user');
+const { HomePage } = require('./home_page').default;
+const { RegisterUserPage } = require('./register_user_page');
+const { newAccountPage } = require('./new_account');
 
 class PageObjectManager {
+
     constructor(page) {
         this.page = page;
         this._homePage = null;
-        this._cartPage = null;
         this._productPage = null;
         this._registerUserPage = null;
     }
@@ -21,4 +22,4 @@ class PageObjectManager {
     }
 }
 
-module.exports = { PageObjectManager }
+export default { PageObjectManager }
