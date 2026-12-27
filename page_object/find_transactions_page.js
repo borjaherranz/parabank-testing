@@ -38,4 +38,4 @@ class FindTransactionsPage {
     }
 }
 
-module.exports = FindTransactionsPage;
+module.exports = { FindTransactionsPage };

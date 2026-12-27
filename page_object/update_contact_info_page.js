@@ -17,4 +17,4 @@ class UpdateContactInfoPage {
     }
 }
 
-module.exports = UpdateContactInfoPage;
+module.exports = { UpdateContactInfoPage };

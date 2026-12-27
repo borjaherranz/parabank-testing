@@ -6,17 +6,12 @@ class HomePage {
         this.password = page.locator("input[type='password']");
         this.loginButton = page.locator("input[value='Log In']");
         this.registerButton = page.locator("a[href*='register']")
-        this.forgetLoginButton = page.locator('a:has-text("Forgot login info?")');
     }
 
     async goToRegisterNewUser() {
         await this.registerButton.click();
     }
 
-    async navigateToAccountService(locator) {
-        await locator.click();
-    }
-    
 }
 
-module.exports = HomePage;
+module.exports = { HomePage };

@@ -43,11 +43,6 @@ class RegisterUserPage {
         await this.registerButton.click();
     }
 
-    async getSuccessMessage() {
-        await this.successMessage.waitForLoadState('networkidle');
-        return this.successMessage.textContent();
-    }
-
 }
 
-module.exports = RegisterUserPage;
+module.exports = { RegisterUserPage };

@@ -40,4 +40,4 @@ class BillPayPage {
     }
 }
 
-module.exports = BillPayPage;
+module.exports = { BillPayPage };

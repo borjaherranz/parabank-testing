@@ -1,5 +1,6 @@
 const { HomePage } = require('./home_page');
 const { RegisterUserPage } = require('./register_user_page');
+const { AccountMenuPage } = require('./account_menu_page');
 const { NewAccountPage } = require('./new_account_page');
 const { AccountsOverviewPage } = require('./accounts_overview_page');
 const { BillPayPage } = require('./bill_pay_page');
@@ -14,6 +15,7 @@ class PageObjectManager {
         this.page = page;
         this._homePage = null;
         this._registerUserPage = null;
+        this._accountMenuPage = null;
         this._newAccountPage = null;
         this._accountsOverviewPage = null;
         this._billPayPage = null;
@@ -32,6 +34,11 @@ class PageObjectManager {
     getRegisterNewUserPage() {
         this._registerUserPage ??= new RegisterUserPage(this.page);
         return this._registerUserPage;
+    }
+
+    getAccountMenuPage() {
+        this._accountMenuPage ??= new AccountMenuPage(this.page);
+        return this._accountMenuPage;
     }
 
     getNewAccountPage() {
@@ -71,4 +78,4 @@ class PageObjectManager {
 
 }
 
-module.exports = PageObjectManager; 
+module.exports = { PageObjectManager }; 
