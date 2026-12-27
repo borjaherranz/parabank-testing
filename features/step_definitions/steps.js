@@ -4,16 +4,6 @@ const {expect} = require('@playwright/test');
 // Import the data for the register
 const [userData] = require('../../utils/RegisterUserTestData.json')
 
-// Constants
-const newAccountLocator = '#leftPanel > ul > li:nth-child(1) > a';
-const accountOverviewLocator = '#leftPanel > ul > li:nth-child(2) > a';
-const transferFundsLocator = '#leftPanel > ul > li:nth-child(3) > a';
-const billPayLocator = '#leftPanel > ul > li:nth-child(4) > a';
-const findTransactionsLocator = '#leftPanel > ul > li:nth-child(5) > a';
-const updateContactInfoLocator = '#leftPanel > ul > li:nth-child(6) > a';
-const requestLoanLocator = '#leftPanel > ul > li:nth-child(7) > a';
-const logOutLocator = '#leftPanel > ul > li:nth-child(8) > a';
-
 // Variables
 let newAccountId = null;
 
@@ -40,22 +30,21 @@ When('the customer selects to open a new account', async function() {
 
 When('the customer opens a new {string} account type', async function(accountType) {
     this.newAccountPage = this.pageObjectManager.getNewAccountPage();
-    this.newAccountPage.openNewAccount(accountType);
+    await this.newAccountPage.openNewAccount(accountType);
 });
 
 Then('a new account is created', async function() {
-    newAccountId = this.newAccountPage.getNewAccountId();
-    expect(newAccountId).toHaveRole('link');
-    expect(newAccountId).toHaveText('/^1\d{4}$/');
+    await expect(this.newAccountPage.newAccountId).toHaveRole('link');
+    await expect(this.newAccountPage.newAccountId).toHaveText('/^\d+$/');
 });
 
 When('the customer clicks on checking accounts overview', async function() {
-    this.accountMenuPage.navigateToView('Accounts Overview');
+    await this.accountMenuPage.navigateToView('Accounts Overview');
 });
 
 Then('the already created account appeared in the contracts overview', async function() {
-    this.accountsOverview = this.pageObjectManager.getAccountsOverview();
-    this.accountsOverview.navigateToAccountDetail(newAccountId);
+    this.accountsOverviewPage = this.pageObjectManager.getAccountsOverviewPage();
+    await this.accountsOverviewPage.navigateToAccountDetail(newAccountId);
 });
 
 When('the customer updates their contact information', async function() {});

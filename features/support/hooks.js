@@ -1,7 +1,7 @@
 const { Before, BeforeStep, After, AfterStep, Status } = require('@cucumber/cucumber');
-const { chromium } = require('@playwright/test');
 const { PageObjectManager } = require('../../page_object/page_object_manager.js');
-const [userData] = require('../../utils/RegisterUserTestData.json');
+
+const { chromium } = require('@playwright/test');
 
 Before({tags: '@e2e', timeout: 30_000}, async function() {
     console.log("I am first to execute");

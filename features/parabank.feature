@@ -8,7 +8,7 @@ Feature: Validation of Parabank Banking Web Application
 
         When  the customer selects to open a new account
         And   the customer opens a new 'CHECKING' account type
-        Then  a new accounts is created
+        Then  a new account is created
 
         When  the customer clicks on checking accounts overview
         Then  the already created account appeared in the contracts overview

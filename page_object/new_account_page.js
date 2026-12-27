@@ -15,7 +15,7 @@ class NewAccountPage {
     }
 
     async getNewAccountId() {
-        return this.newAccountId.textContent();
+        return await this.newAccountId.textContent().trim();
     }
 }
 

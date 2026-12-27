@@ -1,6 +1,6 @@
 [
     {
-        "firstName": "Borja",
+        "firstName": "Borja6",
         "lastName": "Cuadrado",
         "address": "Calle de la paz, 8, 3C",
         "city": "Madrid",
@@ -8,7 +8,7 @@
         "zipCode": "28013",
         "phoneNumber": "666666666",
         "ssn": "123456789",
-        "username": "borja.cuadrado",
+        "username": "borja6.cuadrado",
         "password": "123456",
         "confirmPassword": "123456"
     }
