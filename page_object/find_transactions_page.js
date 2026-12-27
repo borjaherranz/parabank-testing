@@ -38,4 +38,4 @@ class FindTransactionsPage {
     }
 }
 
-export default { FindTransactionsPage };
+module.exports = FindTransactionsPage;

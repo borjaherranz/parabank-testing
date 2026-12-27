@@ -26,7 +26,7 @@ AfterStep(async function({result}) {
     // This hook will be executed after all steps, and take a screenshot on step failure
     if (result.status === Status.FAILED) {
       const screenshot = await this.page.screenshot({ fullPage: true });
-      await this.attach(screenshot, 'image/png');
+      this.attach(screenshot, 'image/png');
     }
   });
 

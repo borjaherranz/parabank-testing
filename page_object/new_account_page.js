@@ -14,4 +14,4 @@ class NewAccountPage {
     }
 }
 
-module.exports = { NewAccountPage };
+module.exports = NewAccountPage;

@@ -17,4 +17,4 @@ class TransferFundsPage {
 
 }
 
-export default { TransferFundsPage };
+module.exports = TransferFundsPage;

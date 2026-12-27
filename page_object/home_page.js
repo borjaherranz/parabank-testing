@@ -19,4 +19,4 @@ class HomePage {
     
 }
 
-export default { HomePage };
+module.exports = HomePage;

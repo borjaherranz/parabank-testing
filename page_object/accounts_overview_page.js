@@ -13,4 +13,4 @@ class AccountsOverviewPage {
 
 }
 
-export default { AccountsOverviewPage };
+module.exports = AccountsOverviewPage ;

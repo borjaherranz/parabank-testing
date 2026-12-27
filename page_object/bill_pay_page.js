@@ -39,3 +39,5 @@ class BillPayPage {
         this.sendPayment.click();
     }
 }
+
+module.exports = BillPayPage;

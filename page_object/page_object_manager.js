@@ -1,14 +1,27 @@
-const { HomePage } = require('./home_page').default;
+const { HomePage } = require('./home_page');
 const { RegisterUserPage } = require('./register_user_page');
-const { newAccountPage } = require('./new_account');
+const { NewAccountPage } = require('./new_account_page');
+const { AccountsOverviewPage } = require('./accounts_overview_page');
+const { BillPayPage } = require('./bill_pay_page');
+const { FindTransactionsPage } = require('./find_transactions_page');
+const { RequestLoanPage } = require('./request_loan_page');
+const { TransferFundsPage } = require('./request_loan_page');
+const { UpdateContactInfoPage } = require('./update_contact_info_page');
 
 class PageObjectManager {
 
     constructor(page) {
         this.page = page;
         this._homePage = null;
-        this._productPage = null;
         this._registerUserPage = null;
+        this._newAccountPage = null;
+        this._accountsOverviewPage = null;
+        this._billPayPage = null;
+        this._findTransactionsPage = null;
+        this._newAccountPage = null;
+        this._requestLoanPage = null;
+        this._transferFundsPage = null;
+        this._updateContactInfoPage = null;
     }
 
     getHomePage() {
@@ -20,6 +33,42 @@ class PageObjectManager {
         this._registerUserPage ??= new RegisterUserPage(this.page);
         return this._registerUserPage;
     }
+
+    getNewAccountPage() {
+        this._newAccountPage ??= new NewAccountPage(this.page);
+        return this._newAccountPage;
+    }
+
+    getAccountsOverviewPage() {
+        this._accountsOverviewPage ??= new AccountsOverviewPage(this.page);
+        return this._accountsOverviewPage;
+    }
+
+    getBillPage() {
+        this._billPayPage ??= new BillPayPage(this.page);
+        return this._billPayPage;
+    }
+
+    getFindTransactionsPage() {
+        this._findTransactionsPage ??= new FindTransactionsPage(this.page);
+        return this._findTransactionsPage;
+    }
+
+    getRequestLoanPage() {
+        this._requestLoanPage ??= new RequestLoanPage(this.page);
+        return this._requestLoanPage;
+    }
+
+    getTransferFundsPage() {
+        this._transferFundsPage ??= new TransferFundsPage(this.page);
+        return this._transferFundsPage;
+    }
+
+    getUpdateContactInfoPage() {
+        this._updateContactInfoPage ??= new UpdateContactInfoPage(this.page);
+        return this._updateContactInfoPage;
+    }
+
 }
 
-export default { PageObjectManager }
+module.exports = PageObjectManager; 

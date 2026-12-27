@@ -50,4 +50,4 @@ class RegisterUserPage {
 
 }
 
-export default { RegisterUserPage };
+module.exports = RegisterUserPage;

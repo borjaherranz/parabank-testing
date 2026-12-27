@@ -16,4 +16,4 @@ class RequestLoanPage {
     }
 }
 
-export default { RequestLoanPage };
+module.exports = RequestLoanPage;
