@@ -12,7 +12,14 @@ Feature: Validation of Parabank Banking Web Application
 
         When  the customer clicks on checking accounts overview
         Then  the already created account appeared in the contracts overview
+        And   the expected account information for all accounts matches
+        
+        When   the customer access to the account details
+        Then   the account detail matches
 
+        When  the customer accesses to the fund transactions associated to the account
+        Then  the information about the fund transactions matches
+        
         When  the customer updates their contact information
         Then  the updated information is displayed
 
